@@ -1,0 +1,6 @@
+{
+  "name": "SmartRoster",
+  "description": "Modern workforce roster, pod allocation, and conflict resolution management dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
